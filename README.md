@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=0e75b6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=0e75b6&style=for-the-badge" />
 
 </div>
 
@@ -33,7 +33,7 @@
 ## 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,c,html,css" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,c,html,css" />
 </p>
 
 ---
@@ -41,7 +41,7 @@
 ## 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
 </p>
 
 ---
@@ -49,7 +49,7 @@
 ## ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 🔹 REST APIs
@@ -67,7 +67,7 @@
 ## 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
 </p>
 
 🔹 Database Design
@@ -82,10 +82,6 @@
 
 ## 🤖 AI & Integrations
 
-<p>
-<img src="https://skillicons.dev/icons?i=github" />
-</p>
-
 🔹 Google Gemini API
 
 🔹 OpenAI API
@@ -99,7 +95,7 @@
 ## ☁️ DevOps & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
 </p>
 
 ---
@@ -128,9 +124,9 @@
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
 
 </div>
 
@@ -140,7 +136,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" />
 
 </div>
 
@@ -182,11 +178,10 @@
 
 ## 🌐 Connect With Me
 
-📧 your-email@example.com
+📧 **chretiensano@gmail.com**
 
-💼 LinkedIn
-
-🌍 Portfolio Website
+💼 **LinkedIn**  
+https://www.linkedin.com/in/nambajimana-sano-chretien-ba8879402
 
 ---
 
