@@ -14,17 +14,17 @@
 
 ## 👨‍💻 About Me
 
-💻 Building scalable web applications and secure APIs
+🔹 Building scalable web applications and secure APIs
 
-⚙️ Passionate about Backend Engineering
+🔹 Passionate about Backend Engineering
 
-🧠 Interested in Software Architecture & System Design
+🔹 Interested in Software Architecture & System Design
 
-🤖 Exploring AI-powered applications and integrations
+🔹 Exploring AI-powered applications and integrations
 
-☁️ Learning Cloud Infrastructure and DevOps
+🔹 Learning Cloud Infrastructure and DevOps
 
-🚀 Always improving through real-world projects
+🔹 Always improving through real-world projects
 
 ---
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 🎨 Frontend
+## 🔹 Frontend
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
@@ -44,7 +44,7 @@
 
 ---
 
-## ⚙️ Backend
+## 🔹 Backend
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
@@ -62,7 +62,7 @@
 
 ---
 
-## 🗄️ Databases
+## 🔹 Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
@@ -100,19 +100,19 @@
 
 ## 🚀 What I Build
 
-🔐 Authentication Systems
+🔹 Authentication Systems
 
-📡 REST APIs
+🔹 REST APIs
 
-🛒 E-Commerce Platforms
+🔹 E-Commerce Platforms
 
-📊 Dashboards & Admin Panels
+🔹 Dashboards & Admin Panels
 
-🤖 AI Applications
+🔹 AI Applications
 
-🗄️ Database-Driven Systems
+🔹 Database-Driven Systems
 
-⚡ Full-Stack Applications
+🔹 Full-Stack Applications
 
 ☁️ Cloud-Ready Projects
 
@@ -158,33 +158,33 @@
 
 ## 📈 Engineering Interests
 
-🏗️ Software Architecture
+🔹 Software Architecture
 
-⚡ Performance Optimization
+🔹 Performance Optimization
 
-🔐 Cybersecurity
+🔹 Cybersecurity
 
-☁️ Cloud Infrastructure
+🔹 Cloud Infrastructure
 
-📡 Distributed Systems
+🔹 Distributed Systems
 
-🤖 Artificial Intelligence
+🔹 Artificial Intelligence
 
-🚀 Scalable Systems
+🔹 Scalable Systems
 
 ---
 
 ## 🌐 Connect With Me
 
-📧 **chretiensano@gmail.com**
+🔹 **chretiensano@gmail.com**
 
-💼 **LinkedIn**  
+🔹 **LinkedIn**  
 https://www.linkedin.com/in/nambajimana-sano-chretien-ba8879402
 
 ---
 
 <div align="center">
 
-### 💡 Building reliable software, one commit at a time.
+### 🔹 Building reliable software, one commit at a time.
 
 </div>
